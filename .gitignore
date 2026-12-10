@@ -1,0 +1,35 @@
+﻿node_modules/
+**/node_modules/
+.env
+.env.*
+!.env.example
+**/dist/
+**/build/
+**/target/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Java / Spring Boot
+**/target/
+**/application-local.properties
+**/application-local.yml
+
+# Local application configuration
+backend/src/main/resources/application.properties
+
+# Eclipse IDE
+**/.settings/
+**/.classpath
+**/.project
+
+# Generated files
+**/target/
+**/dist/
+**/node_modules/
+
+# Local configuration
+backend/src/main/resources/application.properties
