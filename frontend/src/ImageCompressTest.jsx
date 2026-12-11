@@ -161,7 +161,7 @@ function ImageCompressTest() {
       formData.append("targetSizeKB", targetSizeKB);
 
       const response = await fetch(
-        "http://localhost:8080/api/images/compress",
+        "https://fileconquer-backend.onrender.com/api/images/compress",
         {
           method: "POST",
           body: formData,
