@@ -112,6 +112,12 @@ public class ImageCompressionController {
 
         // 4. Read the original image bytes.
         byte[] originalBytes = file.getBytes();
+        System.out.println("========== IMAGE COMPRESSION DEBUG ==========");
+System.out.println("File name: " + file.getOriginalFilename());
+System.out.println("Original size (bytes): " + originalBytes.length);
+System.out.println("Target size (KB): " + targetSizeKB);
+System.out.println("Target size (bytes): " + targetSizeBytes);
+System.out.println("Detected format: " + format);
 
         // 5. If the image already meets the target, return it unchanged.
         if (originalBytes.length <= targetSizeBytes) {
@@ -139,8 +145,9 @@ public class ImageCompressionController {
         }
 
         if (compressedImage == null) {
-            return ResponseEntity.unprocessableEntity().build();
-        }
+    System.out.println("ERROR: Compression could not reach target size.");
+    return ResponseEntity.unprocessableEntity().build();
+}
 
         // 7. Return the compressed image in its original format.
         return createDownloadResponse(compressedImage, format);
