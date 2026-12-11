@@ -26,7 +26,12 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.multipart.MultipartFile;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://fileconquer.netlify.app",
+    "https://fileconquer.in",
+    "https://www.fileconquer.in"
+})
 public class ImageCompressionController {
 
     private static final long MIN_TARGET_KB = 1;
